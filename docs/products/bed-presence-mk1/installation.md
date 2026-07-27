@@ -6,7 +6,7 @@ icon: lucide/package
 
 ## Choose your installation method
 
-The [Bed Presence Mk1](https://www.elevatedsensors.com/products/bed-presence-mk1) base kit includes everything needed to
+The [Bed Presence Mk1](https://www.elevatedsensors.com/store/p/bed-presence-for-esphome) base kit includes everything needed to
 install on beds with standard slats.
 
 - Bed support must be slats or a foundation with slats.
@@ -15,7 +15,7 @@ install on beds with standard slats.
 - The preferred mounting method is a screw into a wooden slat, but mounting tape may be used with metal slats.
 
 If your bed uses a box spring, upholstered base, solid platform, foundation, or doesn't meet the requirements above,
-you’ll need the [Universal Mounting Kit](https://www.elevatedsensors.com/products/bed-presence-universal-mounting-kit)
+you’ll need the [Universal Mounting Kit](https://www.elevatedsensors.com/store/p/box-spring-kit)
 to ensure reliable performance on your bed.
 
 ## Base Slat Install
