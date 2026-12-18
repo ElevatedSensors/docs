@@ -22,10 +22,18 @@ Assistant.
     </label>
 </div>
 
+<!-- BT Proxy Mk1 -->
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="deviceType" value="bt-proxy-mk1" id="deviceType2">
+    <label class="form-check-label" for="deviceType2">
+        BT Proxy Mk1
+    </label>
+</div>
+
 <!-- Add next device -->
 <!-- <div class="form-check"> -->
-<!--     <input class="form-check-input" type="radio" name="deviceType" value="test" id="deviceType2"> -->
-<!--     <label class="form-check-label" for="deviceType2"> -->
+<!--     <input class="form-check-input" type="radio" name="deviceType" value="test" id="deviceType3"> -->
+<!--     <label class="form-check-label" for="deviceType3"> -->
 <!--         Test Device -->
 <!--     </label> -->
 <!-- </div> -->
