@@ -1,0 +1,26 @@
+{
+  "name": "ElevatedSensors.BTProxyMk1",
+  "version": "v1.0.0",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "ota": {
+        "path": "bt-proxy-mk1-esp32c3.ota.bin",
+        "md5": "9217ead0ce12455cf141deb5da7a8a50",
+        "sha256": "7e10f0e8a543051a728dc5b5b9c3a8563a334f7a5a01ad33dd234957386eeb5c",
+        "summary": "Initial release of BT Proxy Mk1 firmware.",
+        "release_url": "https://github.com/ElevatedSensors/bt-proxy-mk1/releases/tag/v1.0.0"
+      },
+      "parts": [
+        {
+          "path": "bt-proxy-mk1-esp32c3.factory.bin",
+          "offset": 0,
+          "md5": "7cf23d334df07f4d3e882d595fdd9850",
+          "sha256": "df48986652533b5562cf8ab56ffb0a6fc458e8cc18d3081ae1037cd4f216a88e"
+        }
+      ]
+    }
+  ]
+}
